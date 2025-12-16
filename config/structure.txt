@@ -1,0 +1,21 @@
+SystemGuard_Pro/
+├── main.py
+├── database/
+│   ├── __init__.py
+│   └── db_manager.py
+├── monitoring/
+│   ├── __init__.py
+│   ├── local_monitor.py
+│   ├── remote_monitor.py
+│   └── performance.py
+├── ui/
+│   ├── __init__.py
+│   ├── main_window.py
+│   ├── components.py
+│   └── styles.py
+├── utils/
+│   ├── __init__.py
+│   └── helpers.py
+└── config/
+    ├── __init__.py
+    └── settings.py
